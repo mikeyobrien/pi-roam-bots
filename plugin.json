@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "roambots",
+	"version": "0.1.0",
+	"title": "Bots",
+	"description": "Proactive AI coworker bots for Pi Roam with calm attention budgets, Chief rollup, inline approvals, and transparent ping traces.",
+	"icon": "smart_toy",
+	"requires": ["pi.sessions", "pi.transcript", "pi.providers"]
+}
